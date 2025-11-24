@@ -6,7 +6,8 @@ import Edit from './Pages/Edit'
 function App() {
   return (
     <Routes>
-      <Route path="profile" index element={<View/>} />
+      <Route index element={<Navigate to="profile" replace />} />
+      <Route path="profile" element={<View/>} />
       <Route path="edit" element={<Edit/>} />
     </Routes>
   )

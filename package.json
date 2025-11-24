@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://GhinaAltayeb.github.io/Task2/",
+  "homepage": "https://GhinaAltayeb.github.io/Task3/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
